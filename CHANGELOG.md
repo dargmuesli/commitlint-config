@@ -1,3 +1,9 @@
+## [0.0.8](https://github.com/dargmuesli/commitlint-config/compare/0.0.7...0.0.8) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([bbb0ff6](https://github.com/dargmuesli/commitlint-config/commit/bbb0ff63effe8bf4c2b785565a3f3368c4302182))
+
 ## [0.0.7](https://github.com/dargmuesli/commitlint-config/compare/0.0.6...0.0.7) (2026-11-23)
 
 ### Bug Fixes
